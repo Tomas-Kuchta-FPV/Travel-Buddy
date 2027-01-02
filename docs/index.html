@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f3ed">
+    <meta
+      name="description"
+      content="Meet Travel Buddy: an open-source, solar-assisted Meshtastic handheld made for the trail, the workshop, and everywhere in between."
+    >
+    <title>Travel Buddy — Find your own signal</title>
+    <link rel="stylesheet" href="./styles.css?v=13">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Travel Buddy home">
+        <span class="wordmark-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <path d="M20 4.5 34 12v16L20 35.5 6 28V12L20 4.5Z" />
+            <path d="M14 15.5v9m6-12v15m6-12v9" />
+          </svg>
+        </span>
+        <span>travel buddy<span class="wordmark-period">.</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#about">The idea</a>
+        <a href="#details">Inside the build</a>
+        <a class="nav-github" href="https://github.com/Tomas-Kuchta-FPV/Travel-Buddy" target="_blank" rel="noreferrer">
+          Explore the project <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> An open-source field companion</p>
+          <h1 id="hero-title">Find your<br>own <span>signal.</span></h1>
+          <p class="hero-description">
+            A little more connected, a little less plugged in. Travel Buddy is a pocketable
+            Meshtastic device built for the moments when the trail takes you off the map.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#about">
+              Meet Travel Buddy <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+          <div class="hero-footnote">
+            <span class="footnote-mark" aria-hidden="true">✳</span>
+            <span>Made for the outdoors.<br>Made to be made your own.</span>
+          </div>
+        </div>
+
+        <figure class="hero-image">
+          <img
+            src="../Assets/Images/V1.1.2/Travel_Buddy_hand-V1.1.2-noBG.png"
+            alt="Red-and-blue Travel Buddy handheld radio with its e-ink screen, antenna, and keypad"
+            fetchpriority="high"
+          >
+          <figcaption class="image-caption">
+            <span><span class="caption-dot"></span> BUILT BY HAND</span>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="signal-strip" aria-label="At a glance">
+        <p>GOOD THINGS TRAVEL LIGHT</p>
+        <span class="strip-divider" aria-hidden="true"></span>
+        <span><span class="strip-icon">⌁</span> Off-grid messaging</span>
+        <span><span class="strip-icon">◉</span> GPS, built in</span>
+        <span><span class="strip-icon">☼</span> Solar-ready design</span>
+      </section>
+
+      <section class="intro section-wrap" id="about">
+        <div class="section-kicker"><span>01</span> / A different kind of connection</div>
+        <div class="intro-layout">
+          <h2>Stay close<br>to <em>what matters.</em></h2>
+          <div class="intro-copy">
+            <p>
+              Travel Buddy brings the spirit of Meshtastic into a device you can actually
+              take anywhere. No big screen. No constant check-ins. Just a thoughtful little
+              tool for staying in touch when there’s no cell signal to count on.
+            </p>
+            <p>
+              Built around the Seeed Studio Wio Tracker L1, it pairs a low-power e-ink
+              display with a familiar 3×4 keyboard, GPS, and room for a big battery.
+              A solar panel helps keep the adventure going.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="details" id="details">
+        <div class="details-inner">
+          <div class="details-heading">
+            <div class="section-kicker section-kicker-light"><span>02</span> / Thoughtful by nature</div>
+            <h2>Small device.<br><em>Wide open.</em></h2>
+            <p>Every part has a place. Every feature has a reason to be there.</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <span class="feature-number">01</span>
+              <span class="feature-icon" aria-hidden="true">⌁</span>
+              <h3>Messages, off-grid</h3>
+              <p>Meshtastic-powered mesh communication, made for adventures beyond cell coverage.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-number">02</span>
+              <span class="feature-icon" aria-hidden="true">◉</span>
+              <h3>Know where you are</h3>
+              <p>GPS and a crisp 2.3-inch e-ink display help keep the essentials in view.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-number">03</span>
+              <span class="feature-icon" aria-hidden="true">⌗</span>
+              <h3>Keys, not a touchscreen</h3>
+              <p>A tactile 3×4 Nokia-style keyboard makes typing feel right at home.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-number">04</span>
+              <span class="feature-icon" aria-hidden="true">☼</span>
+              <h3>Ready for the long way</h3>
+              <p>A space-conscious build leaves room for a big battery and solar charging.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="build section-wrap" id="build">
+        <div class="section-kicker"><span>03</span> / Designed, assembled, carried</div>
+        <div class="build-layout">
+          <div class="build-copy">
+            <h2>Not just a device.<br><em>A work in progress.</em></h2>
+            <p>
+              From a custom enclosure to a purpose-built keypad, Travel Buddy is a hands-on
+              hardware project—and an invitation to tinker. It’s made to be opened,
+              understood, and repaired. If something goes wrong out in the field, you can
+              get hands-on and fix it yourself instead of relying on a sealed device.
+            </p>
+            <div class="build-links">
+              <a class="underlined-link" href="https://github.com/Tomas-Kuchta-FPV/Travel-Buddy/tree/main/Fabrication" target="_blank" rel="noreferrer">Explore fabrication files <span aria-hidden="true">↗</span></a>
+              <a class="underlined-link" href="../4x3%20keyboard/production/bom.csv">View the keyboard BOM (CSV) <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <figure class="build-image">
+            <img
+              src="../Assets/Images/V1.1.2/Opened-V1.1.2.png"
+              alt="Travel Buddy opened up to show its circuit board, battery, and internal components"
+              loading="lazy"
+            >
+            <figcaption>THE DETAILS ARE THE ADVENTURE <span>↗</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="closing">
+        <div class="closing-spark" aria-hidden="true">✳</div>
+        <p class="eyebrow">Curious minds welcome</p>
+        <h2>Go a little<br><em>further.</em></h2>
+        <p class="closing-copy">Open hardware, an ongoing build, and plenty of room to make it your own.</p>
+        <a class="button button-light" href="https://github.com/Tomas-Kuchta-FPV/Travel-Buddy" target="_blank" rel="noreferrer">
+          Explore Travel Buddy on GitHub <span aria-hidden="true">↗</span>
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-wordmark" href="#top">
+        <span class="wordmark-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <path d="M20 4.5 34 12v16L20 35.5 6 28V12L20 4.5Z" />
+            <path d="M14 15.5v9m6-12v15m6-12v9" />
+          </svg>
+        </span>
+        <span>travel buddy<span class="wordmark-period">.</span></span>
+      </a>
+      <span>An independent open-source hardware project.</span>
+      <a class="footer-top" href="#top">Back to top ↑</a>
+    </footer>
+  </body>
+</html>
