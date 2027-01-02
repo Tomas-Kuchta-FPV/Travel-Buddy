@@ -19,7 +19,7 @@ Took inspiration from the original idea of Meshtastic and made a hiker, prepper 
 
 ![Front and back views](./Assets/Images/Design/Front-back-combined.jpg)
 
-[▶ Watch the video](./TravelBuddy.mp4)
+[▶ Watch the video](./Assets/TravelBuddy.mp4)
 
 ## Use cases
 Built for hikers, makers, preppers, and everyday carry adventurers who like their tech smart, tough, and a little bit magical.
