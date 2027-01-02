@@ -39,15 +39,18 @@ a:focus-visible {
 }
 
 .site-header {
-  position: relative;
-  z-index: 2;
+  position: sticky;
+  top: 0;
+  z-index: 10;
   display: flex;
-  width: min(100% - 112px, 1440px);
+  width: 100%;
   height: 96px;
   align-items: center;
   justify-content: space-between;
-  margin: 0 auto;
+  padding: 0 max(56px, calc((100% - 1440px) / 2));
   border-bottom: 1px solid var(--line);
+  background: rgba(245, 243, 237, 0.96);
+  backdrop-filter: blur(12px);
 }
 
 .wordmark {
@@ -64,17 +67,15 @@ a:focus-visible {
   width: 34px;
   height: 34px;
   place-items: center;
-  border: 1px solid rgba(66, 93, 69, 0.38);
   border-radius: 50%;
-  color: var(--green);
+  overflow: hidden;
 }
 
-.wordmark-icon svg {
-  width: 23px;
-  stroke: currentColor;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-width: 1.4;
+.wordmark-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 .wordmark-period {
@@ -685,10 +686,6 @@ h1 span,
   height: 28px;
 }
 
-.footer-wordmark .wordmark-icon svg {
-  width: 19px;
-}
-
 .footer-top {
   color: #414e43;
   font-weight: 650;
@@ -701,7 +698,6 @@ h1 span,
 }
 
 @media (max-width: 900px) {
-  .site-header,
   .hero,
   .section-wrap {
     width: min(100% - 64px, 700px);
@@ -709,6 +705,8 @@ h1 span,
 
   .site-header {
     height: 78px;
+    padding-right: 32px;
+    padding-left: 32px;
   }
 
   .site-nav {
@@ -786,14 +784,16 @@ h1 span,
     scroll-padding-top: 4rem;
   }
 
-  .site-header,
   .hero,
   .section-wrap {
     width: calc(100% - 40px);
   }
 
   .site-header {
+    width: 100%;
     height: 70px;
+    padding-right: 20px;
+    padding-left: 20px;
   }
 
   .wordmark {
@@ -1036,9 +1036,6 @@ h1 span,
     height: 25px;
   }
 
-  .footer-wordmark .wordmark-icon svg {
-    width: 16px;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
