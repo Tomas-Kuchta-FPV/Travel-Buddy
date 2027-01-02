@@ -1,5 +1,3 @@
-EUR → USD,,"1,17",,,,
-,,,,,,
 Item,Qty,Price (USD),Link,Notes,Alternative link,Description
 Wio tracker L1 Eink,1,$32.75,https://www.seeedstudio.com/Wio-Tracker-L1-E-ink-p-6456.html,,,
 ~ Seed studio EU VAT + shipping,1,$19.36,,,,
@@ -33,3 +31,5 @@ Or a modified SH2.0 also works",
 Subtotal,,$19.42,,,,
 ,,,,,,
 Total,,$97.91,,,,
+,,,,,,
+EUR → USD,,"1,17",,,,
