@@ -1,0 +1,35 @@
+EUR → USD,,"1,17",,,,
+,,,,,,
+Item,Qty,Price (USD),Link,Notes,Alternative link,Description
+Wio tracker L1 Eink,1,$32.75,https://www.seeedstudio.com/Wio-Tracker-L1-E-ink-p-6456.html,,,
+~ Seed studio EU VAT + shipping,1,$19.36,,,,
+Subtotal,,$52.11,,,,
+,,,,,,
+~ 3D printed parts,1,~ $5,,,,
+Plexiglas to cover the screen and PV,1,,,,,
+,,,,,,
+Bare PCB,1,$4.00,/4x3 keyboard/production/3x4_Keyboard_V2.zip,,,
+JLCPCB EU VAT + shipping,1,$1.50,,,,
+Subtotal,,$5.50,,,,
+,,,,,,
+M2x4 flathead,5,$1.05,https://www.aliexpress.com/item/1005006738242477.html,For the keyboard,,
+M2x6,4,$1.05,https://www.aliexpress.com/item/1005006738242477.html,For the wio. Or you can use M2x4,,
+M3x6,6,$1.50,https://www.aliexpress.com/item/32810852732.html,For the shell,,
+Subtotal,,$3.60,,,,
+,,,,,,
+"0805Passives C(1uF, 100nF) R(10k)",-,$0.50,The full list is in 4x3 keyboard/production/bom.csv,,,
+TCA8418RTWR,1,$0.57,https://www.lcsc.com/product-detail/C138713.html,,https://www.aliexpress.com/item/33026225094.html,I2C keyboard matrix
+ME6211C33M5G,1,$0.05,https://www.lcsc.com/product-detail/C82942.html,,https://www.aliexpress.com/item/1005008748602232.html,3.3V Positive Fixed SOT-23-5 LDO
+TS-1187A-B-A-B,12,$0.22,https://www.lcsc.com/product-detail/C318884.html,,https://www.aliexpress.com/item/1005008182839695.html Color: No.1,Tactile Switch SPST 160gf 1.5mm 5.1mm x 5.1mm Surface Mount
+S4B-PH-K-S(LF)(SN),1,$0.05,https://www.lcsc.com/product-detail/C157926.html,,https://www.aliexpress.com/item/33053313994.html Pins: 4P,4 position 2mm Pitch 2A Right Angle
+LCSC Shipping,-,$15.89,,,,
+Subtotal,,$17.28,,,,
+,,,,,,
+5V Solar panel 69x110,1,$3.59,https://www.aliexpress.com/item/1005009205739856.html Color: 1.2W 5V,,https://www.aliexpress.com/item/32906698984.html,
+955565 Battery 3.7V 5000mAh,,$11.22,https://www.aliexpress.com/item/1005012968874436.html,,,"max. H<58mm, W<72mm, T<12mm"
+1.0mm 2p JST for the baterry,,$1.10,https://www.aliexpress.com/item/1005006016256124.html,"Mind the polarity, Or use the included adapter",,
+Groove cable,,$3.51,https://www.seeedstudio.com/Grove-Universal-4-Pin-20cm-Unbuckled-Cable-5-PCs-Pack-p-749.html,They are using their own connector,"https://shop.m5stack.com/products/4pin-buckled-grove-cable
+Or a modified SH2.0 also works",
+Subtotal,,$19.42,,,,
+,,,,,,
+Total,,$97.91,,,,

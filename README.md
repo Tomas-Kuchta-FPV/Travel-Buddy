@@ -15,9 +15,11 @@ Took inspiration from the original idea of Meshtastic and made a hiker, prepper 
 - **Solar panel** so your battery can be rechargerd from 0 to 100 in just two daays
 - Space for a **big battery** for the days when the sun isn't shining
 
-![Project views](./Images/Project-views-combined.jpg)
+![Project views](./Assets/Images/V1/Project-views-combined.jpg)
 
-![Front and back views](./Images/Front-back-combined.jpg)
+![Front and back views](./Assets/Images/Design/Front-back-combined.jpg)
+
+[▶ Watch the video](./TravelBuddy.mp4)
 
 ## Use cases
 Built for hikers, makers, preppers, and everyday carry adventurers who like their tech smart, tough, and a little bit magical.
@@ -30,13 +32,17 @@ Built for hikers, makers, preppers, and everyday carry adventurers who like thei
 
 **EDC** enthusiasts get a pocketable device that just works. No constant charging anxiety, no fragile glass screens, no babysitting. Toss it in your bag or clip it to your gear and let it quietly do its job, day after day, powered by sunlight and good engineering dreams.
 
-![Top, front, and PCB views](./Images/Details-combined.jpg)
+## Building it
+Parts that need to be bought are in [BOM.csv](/Fabrication/BOM.csv) and the rest can be 3D printed see the [Fabrication folder](/Fabrication/Travel_buddy_V1.1-allcase.3mf).  
+
+### Firmware
+Its compatible with stock [Meshtastic](https://meshtastic.org/) and Meshcore [Mishmesh](https://burakcan.github.io/MeshCore-mishmesh/).  
 
 ## My motivation to build it
 It is some sort of challange to see wether I can do a project thar can be comercialized, almost evhery project can end up making some money but many times it depends wether its worth it.  
 I have way more faith when I built the physical prototype as it seems like a super cool and handy idea.  
 And also it's a whole lot of fun to do a project that doesn't need to worry about money or the general public. ;)
 
+![Top, front, and PCB views](./Assets/Images/Design/Details-combined.jpg)
 
-## BOM
-[BOM.ods](/BOM.ods)
+Made with <3 by Tomáš Kuchta
