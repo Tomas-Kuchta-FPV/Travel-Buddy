@@ -15,13 +15,9 @@ Took inspiration from the original idea of Meshtastic and made a hiker, prepper 
 - **Solar panel** so your battery can be rechargerd from 0 to 100 in just two daays
 - Space for a **big battery** for the days when the sun isn't shining
 
-| Meshtastic | Meshcore |
-|:---:|:---:|
-| <img src="./Images/Finished_project-V1.JPG" alt="Meshtastic finished project" width="420"> | <img src="./Images/Travel_Buddy-V1.1.1.jpg" alt="Meshcore finished project" width="420"> |
+![Project views](./Images/Project-views-combined.jpg)
 
-| Front | Back |
-|:---:|:---:|
-| <img src="./Images/Front-V1.png" alt="Front" width="420"> | <img src="./Images/Back-V1.png" alt="Back" width="420"> |
+![Front and back views](./Images/Front-back-combined.jpg)
 
 ## Use cases
 Built for hikers, makers, preppers, and everyday carry adventurers who like their tech smart, tough, and a little bit magical.
@@ -34,9 +30,7 @@ Built for hikers, makers, preppers, and everyday carry adventurers who like thei
 
 **EDC** enthusiasts get a pocketable device that just works. No constant charging anxiety, no fragile glass screens, no babysitting. Toss it in your bag or clip it to your gear and let it quietly do its job, day after day, powered by sunlight and good engineering dreams.
 
-| Top | Front | PCB |
-|:---:|:---:|:---:|
-| <img src="./Images/Top.png" alt="Top" width="280"> | <img src="./Images/Front_transparent_4-3.png" alt="Transparent front" width="280"> | <img src="./Images/PCB_V2.png" alt="PCB" width="280"> |
+![Top, front, and PCB views](./Images/Details-combined.jpg)
 
 ## My motivation to build it
 It is some sort of challange to see wether I can do a project thar can be comercialized, almost evhery project can end up making some money but many times it depends wether its worth it.  
